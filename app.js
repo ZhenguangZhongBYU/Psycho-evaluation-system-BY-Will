@@ -62,7 +62,7 @@ class AetherMindApp {
             }
         };
         this.isProcessing = false;
-        this.deepseekApiKey = 'sk-513955c552da4a0fbb0c93e2e8d5c042';
+        this.deepseekApiKey = 'sk-d601c9d34550495dac49fd38aa821c03';
         
         // 智慧句子库
         this.wisdomQuotes = [
