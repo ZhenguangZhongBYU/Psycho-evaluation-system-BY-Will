@@ -1,5 +1,5 @@
 # AetherMind Psychological Assessment System
-# AetherMind 心理测评系统
+# AetherMind 心理测评系统 (thanks to Luran Yin for helpling me with this project)
 
 ## 📋 Table of Contents / 目录
 - [Overview / 概述](#overview--概述)
